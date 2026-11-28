@@ -1,0 +1,34 @@
+plugins {
+    id 'java'
+}
+
+group = 'dev.baran'
+version = '0.0.1'
+
+repositories {
+    maven {
+        url = 'https://maven.fabricmc.net/'
+    }
+}
+
+dependencies {
+    compileOnly 'net.fabricmc:fabric-loader:0.16.9'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+}
+
+processResources {
+    filteringCharset = 'UTF-8'
+}
+
+jar {
+    archiveBaseName = 'CatLean-Mobile-C1-Guard'
+}

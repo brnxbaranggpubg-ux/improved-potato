@@ -26,6 +26,8 @@ This signature matches the OpenJDK AArch64 C1 compiler issue **JDK-8320682**. Th
 
 The earlier Mojang `401` and Realms JWT errors are separate authentication failures. They do not explain this native VM abort.
 
+A January 2025 Azul Zulu Java 21 release note lists `JDK-8320682` among the Java 21 fixes. This confirms that Java 21 builds with this fix exist; it does not prove that every Android runtime includes it. The reported `21.0.1-internal` runtime is much older than those patched distributions.
+
 ## What this means for a mod build
 
 Changing or repacking CatLean's classes cannot repair an assertion inside `libjvm.so`. The current `improved-potato` repository has no source or Gradle project, so there is no mobile-recode source to compile yet.
